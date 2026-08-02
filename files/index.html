@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hearth &amp; Hour — Neighborhood Coffee</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="brand"><span class="mark"></span> Hearth &amp; Hour</div>
+    <ul class="navlinks">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#visit">Hours &amp; Visit</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+    <div class="nav-status"><span class="pulse"></span> <span id="status-text">Open until 4pm</span></div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Open daily from 6am</div>
+      <h1>Coffee before the <em>rest of the day</em> starts.</h1>
+      <p class="lede">A small counter on the corner of 5th and Elm. We pull espresso, steep loose-leaf, and keep the pastry case honest. Come for the quiet hour before nine.</p>
+      <div class="hero-ctas">
+        <a class="btn-primary" href="#menu">View the menu</a>
+        <a class="btn-ghost" href="#visit">Get directions →</a>
+      </div>
+      <div class="hero-addr">
+        <div><strong>Address</strong>512 Elm Street, Unit A</div>
+        <div><strong>Today</strong>6:00am – 4:00pm</div>
+        <div><strong>Phone</strong>(503) 555-0148</div>
+      </div>
+    </div>
+
+    <div class="arc-card">
+      <div class="arc-head">
+        <span class="label">Today's hours</span>
+        <span class="val mono">6:00a – 4:00p</span>
+      </div>
+      <svg class="arc" viewBox="0 0 440 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arc showing today's hours from 6am to 4pm, with the current time marked mid-morning as open">
+        <path d="M20,170 Q220,10 420,170" fill="none" stroke="var(--line)" stroke-width="2"/>
+        <path d="M20,170 Q220,10 420,170" fill="none" stroke="var(--amber)" stroke-width="3" stroke-linecap="round"
+              stroke-dasharray="620" stroke-dashoffset="150"/>
+        <circle cx="20" cy="170" r="4" fill="var(--ink-dim)"/>
+        <circle cx="420" cy="170" r="4" fill="var(--ink-dim)"/>
+        <circle cx="205" cy="42" r="6" fill="var(--amber-soft)">
+          <animate attributeName="r" values="5;7;5" dur="2.4s" repeatCount="indefinite"/>
+        </circle>
+        <text x="20" y="192" fill="var(--ink-dim)" font-size="11" font-family="JetBrains Mono, monospace">6:00a</text>
+        <text x="200" y="30" fill="var(--amber-soft)" font-size="11" font-family="JetBrains Mono, monospace">now · 10:40a</text>
+        <text x="392" y="192" fill="var(--ink-dim)" font-size="11" font-family="JetBrains Mono, monospace">4:00p</text>
+      </svg>
+      <div class="arc-legend">
+        <span>Opened 4h 40m ago</span>
+        <span>Closes in 5h 20m</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true">
+  <div class="strip-inner">
+    <span>Single-origin espresso</span>
+    <span>Loose-leaf tea</span>
+    <span>Baked in-house daily</span>
+    <span>Oat, whole, almond milk</span>
+    <span>Free wifi after 10am</span>
+    <span>Dog friendly patio</span>
+    <span>Single-origin espresso</span>
+    <span>Loose-leaf tea</span>
+    <span>Baked in-house daily</span>
+    <span>Oat, whole, almond milk</span>
+    <span>Free wifi after 10am</span>
+    <span>Dog friendly patio</span>
+  </div>
+</div>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">On the counter</div>
+      <h2>Today's menu.</h2>
+      <p>Espresso pulled on a two-group La Marzocco, drip brewed by the cup, milk steamed to order. Pastries come out of the oven at 6:30 and 11.</p>
+    </div>
+
+    <div class="menu-cols">
+      <div class="menu-group">
+        <h3>Espresso</h3>
+        <div class="menu-item">
+          <div><span class="name">Espresso</span><span class="desc">Double shot, house blend</span></div>
+          <span class="price">$3.50</span>
+        </div>
+        <div class="menu-item">
+          <div><span class="name">Cortado</span><span class="desc">Equal parts espresso and steamed milk</span></div>
+          <span class="price">$4.25</span>
+        </div>
+        <div class="menu-item">
+          <div><span class="name">Cappuccino</span><span class="desc">Deep foam, single origin option</span></div>
+          <span class="price">$4.75</span>
+        </div>
+        <div class="menu-item">
+          <div><span class="name">Latte</span><span class="desc">Hot or iced, any milk</span></div>
+          <span class="price">$5.00</span>
+        </div>
+        <div class="menu-item">
+          <div><span class="name">Honey Oat Latte</span><span class="desc">House-made oat milk, local honey</span></div>
+          <span class="price">$5.75</span>
+        </div>
+      </div>
+
+      <div class="menu-group">
+        <h3>Drip &amp; Tea</h3>
+        <div class="menu-item">
+          <div><span class="name">Drip Coffee</span><span class="desc">Rotating single origin, ask what's on</span></div>
+          <span class="price">$3.25</span>
+        </div>
+        <div class="menu-item">
+          <div><span class="name">Pour Over</span><span class="desc">Slow-brewed, one cup at a time</span></div>
+          <span class="price">$5.50</span>
+        </div>
+        <div class="menu-item">
+          <div><span class="name">Cold Brew</span><span class="desc">Steeped 18 hours, served over ice</span></div>
+          <span class="price">$4.50</span>
+        </div>
+        <div class="menu-item">
+          <div><span class="name">Loose-Leaf Tea</span><span class="desc">Sencha, chamomile, or Earl Grey</span></div>
+          <span class="price">$3.75</span>
+        </div>
+        <div class="menu-item">
+          <div><span class="name">Chai Latte</span><span class="desc">House-spiced concentrate, steamed milk</span></div>
+          <span class="price">$5.00</span>
+        </div>
+      </div>
+
+      <div class="menu-group">
+        <h3>Pastry Case</h3>
+        <div class="menu-item">
+          <div><span class="name">Butter Croissant</span></div>
+          <span class="price">$4.00</span>
+        </div>
+        <div class="menu-item">
+          <div><span class="name">Morning Bun</span><span class="desc">Orange, cardamom, sugared crust</span></div>
+          <span class="price">$4.50</span>
+        </div>
+        <div class="menu-item">
+          <div><span class="name">Sourdough Toast</span><span class="desc">Butter or house jam</span></div>
+          <span class="price">$5.50</span>
+        </div>
+        <div class="menu-item">
+          <div><span class="name">Banana Bread</span></div>
+          <span class="price">$4.25</span>
+        </div>
+      </div>
+
+      <div class="menu-group">
+        <h3>Extras</h3>
+        <div class="menu-item">
+          <div><span class="name">Extra Shot</span></div>
+          <span class="price">$1.00</span>
+        </div>
+        <div class="menu-item">
+          <div><span class="name">Flavored Syrup</span><span class="desc">Vanilla, lavender, or maple</span></div>
+          <span class="price">$0.75</span>
+        </div>
+        <div class="menu-item">
+          <div><span class="name">Alternative Milk</span></div>
+          <span class="price">$0.75</span>
+        </div>
+        <div class="menu-item">
+          <div><span class="name">To-Go Cup of Ice</span></div>
+          <span class="price">Free</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Find us</div>
+      <h2>Hours &amp; visit.</h2>
+      <p>Corner spot with counter seating, a long communal table, and a small patio out back. Cash and card both fine.</p>
+    </div>
+
+    <div class="visit-grid">
+      <table class="hours-table">
+        <tr class="today"><td>Monday</td><td>6:00a – 4:00p</td></tr>
+        <tr><td>Tuesday</td><td>6:00a – 4:00p</td></tr>
+        <tr><td>Wednesday</td><td>6:00a – 4:00p</td></tr>
+        <tr><td>Thursday</td><td>6:00a – 4:00p</td></tr>
+        <tr><td>Friday</td><td>6:00a – 6:00p</td></tr>
+        <tr><td>Saturday</td><td>7:00a – 6:00p</td></tr>
+        <tr><td>Sunday</td><td>7:00a – 2:00p</td></tr>
+      </table>
+
+      <div class="map-card">
+        <div class="map-frame">
+          <iframe src="https://www.google.com/maps?q=512+Elm+Street&output=embed" loading="lazy" title="Map showing shop location" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="map-addr">
+          <strong>Hearth &amp; Hour</strong>
+          512 Elm Street, Unit A · Corner entrance on 5th
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <div class="eyebrow">See you at the counter</div>
+    <h2>First cup's easy to find.</h2>
+    <p>No reservations, no app required — just walk in. We start pulling shots at 6.</p>
+    <a class="btn-primary" href="#visit">Get directions</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div>
+      <div class="brand"><span class="mark"></span> Hearth &amp; Hour</div>
+      <p class="addr">512 Elm Street, Unit A</p>
+    </div>
+    <ul class="footer-links">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#visit">Hours</a></li>
+      <li><a href="#">Catering</a></li>
+      <li><a href="#">Instagram</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
